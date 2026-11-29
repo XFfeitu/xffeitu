@@ -19,10 +19,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v3
         with:
           gradle-version: '8.4'
-      - name: Build debug APKs
-        run: gradle assembleDebug --no-daemon --stacktrace
+      - name: Locate source and build
+        run: echo "settings.gradle located at $(find . -name settings.gradle -not -path '*/build/*' | head -1)" && SRC_DIR=$(dirname "$(find . -name settings.gradle -not -path '*/build/*' | head -1)") && echo "SRC_DIR=$SRC_DIR" >> $GITHUB_ENV && cd "$SRC_DIR" && gradle assembleDebug --no-daemon --stacktrace
       - name: Copy APKs
-        run: mkdir -p artifacts && cp tvapp/build/outputs/apk/debug/tvapp-debug.apk artifacts/KidsGuard-TV.apk && cp phoneapp/build/outputs/apk/debug/phoneapp-debug.apk artifacts/KidsGuard-Phone.apk
+        run: mkdir -p artifacts && cp "$SRC_DIR/tvapp/build/outputs/apk/debug/tvapp-debug.apk" artifacts/KidsGuard-TV.apk && cp "$SRC_DIR/phoneapp/build/outputs/apk/debug/phoneapp-debug.apk" artifacts/KidsGuard-Phone.apk
       - uses: actions/upload-artifact@v4
         with:
           name: KidsGuard-APKs
