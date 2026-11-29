@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">儿童桌面</string>
+    <string name="empty_hint">还没有配置应用。请用手机端连接本电视，勾选允许的应用后下发。</string>
+    <string name="usage_label">今日已用 %1$d / %2$d 分钟</string>
+    <string name="usage_no_permission">未获得使用情况访问权限，时长统计不可用。请用 ADB 授予 PACKAGE_USAGE_STATS。</string>
+    <string name="time_up_title">今天的观看时间到了</string>
+    <string name="time_up_body">明天再看吧，或者请家长用手机端解锁。</string>
+</resources>
