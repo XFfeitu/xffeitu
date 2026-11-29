@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">儿童电视管理</string>
+    <string name="scan_hint">扫描同一 Wi-Fi 下的电视</string>
+    <string name="status_idle">未连接。先扫描电视，或手动输入电视 IP。</string>
+    <string name="scanning">正在扫描…</string>
+    <string name="no_device">未发现电视。请确认电视端已安装儿童桌面并处于开机状态。</string>
+    <string name="device_found">发现 %1$d 台设备</string>
+    <string name="connected">已连接：%1$s</string>
+    <string name="connect_failed">连接失败：%1$s</string>
+</resources>
